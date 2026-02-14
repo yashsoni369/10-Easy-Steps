@@ -9,20 +9,20 @@
 
 
 # 10-Easy-Steps
-A Repository Created for #Hacktoberfest to Help Beginners Get Started with Code. Go to the issues, pick one of the ones labeled Hacktoberfest for more instructions on how you can contribute and make your first (second, third or forth) pull request.
+A Repository created for #Hacktoberfest to help beginners get started with code. Go to the issues, pick one of the ones labeled Hacktoberfest for more instructions on how you can contribute and make your first (second, third, or fourth) pull request.
 
-Remember to sign-up for [Hacktoberfest](https://hacktoberfest.digitalocean.com/) to qualify for your free Tshirt, or to have a Tree planted in your name. The event runs for the Month of October each year - and you can sign up now. I am merging Pull-Requests at once a day during #Hacktoberfest
+Remember to sign up for [Hacktoberfest](https://hacktoberfest.digitalocean.com/) to qualify for your free T-shirt or to have a tree planted in your name. The event runs for the month of October each year, and you can sign up now. I merge pull requests at least once a day during #Hacktoberfest.
 
-If you would like to know how you can contribute to this project - do read the [Contributing.MD](https://github.com/msandfor/10-Easy-Steps/blob/master/contributing.md). There are issues for begginers set-up for #Hacktoberfest and labeled as such. Each issue should give you enough guidance to complete your first (2nd, 3rd or 4th) Pull Request - but if they do not, feel free to ask for help by commenting on the issue. Do not be afraid, there is nothing but support here.
+If you would like to know how you can contribute to this project, read the [Contributing.MD](https://github.com/msandfor/10-Easy-Steps/blob/master/contributing.md). There are issues for beginners set up for #Hacktoberfest and labeled as such. Each issue should give you enough guidance to complete your first (2nd, 3rd, or 4th) pull request — but if they do not, feel free to ask for help by commenting on the issue. Do not be afraid, there is nothing but support here.
 
-Also, I'd love it if you've found this Project useful - Could you please click on the :star: for this repository.
+Also, if you have found this project useful, please click on the :star: for this repository.
 
 > A curated list of the 10 things Beginners need to know to get started in code (and interesting things to help the more advanced progress). Dip into them and try to just do a little bit each day
 
 
 ## Table of Contents
 * [What, Where, Why?](#what-where-why)
-* [Get into Github](#get-into-github)
+* [Get into GitHub](#get-into-github)
 * [Try Some Code](#try-some-code)
 * [Follow Some Mentors](#follow-some-mentors)
 * [Get Involved](#get-involved)
@@ -31,7 +31,7 @@ Also, I'd love it if you've found this Project useful - Could you please click o
 * [Subscribe to Some YouTube Vids](#subscribe-to-some-youtube-vids)
 * [Watch Some Twitch Channels](#watch-some-twitch-channels)
 * [Conferences](#conferences)
-* [And Then What?](##and-then-what?)
+* [And Then What?](#and-then-what)
 
 # Resources
 
@@ -46,35 +46,35 @@ Also, I'd love it if you've found this Project useful - Could you please click o
 | [How to Contribute to Open Source](https://opensource.guide/how-to-contribute/) | @nayafia, @bkeepers, @stephbwills, and @mlinksva | 1 | Really good Why and What Guide of Open Source |
 
 
-## Get into Github
+## Get into GitHub
 | Description | Author | Step | Comments |  
 |------|--------|------------------|----------------|  
 | [Hello World](https://guides.github.com/activities/hello-world/) | GitHub Guides | 2 | Everyone starts with Hello World, it's like ABC for Coders |
 | [How to Contribute to an Open Source Project on GitHub](https://egghead.io/courses//') | Kent C Dodds | 2 | A kind mind gently introduces the concept of Open Source |
-| [Prefer GUI Over Command Line Tools](https://desktop.github.com/) | Github Desktop | 2 | You don't have to code in the command line | 
+| [Prefer GUI Over Command Line Tools](https://desktop.github.com/) | GitHub Desktop | 2 | You don't have to code in the command line | 
 | [An Introduction to GitHub](https://lab.github.com/githubtraining/introduction-to-github) | GitHub Learning Labs | 2 | A bot can teach you to code |
 | [Communicating Using Markdown](https://lab.github.com/githubtraining/communicating-using-markdown) | GitHub Learning Labs | 2 | Creating Simplified Webpages |
 | [Make Your First Contribution to Open Source](https://github.com/firstcontributions/first-contributions/blob/master/gui-tool-tutorials/github-desktop-tutorial.md) | FirstContributions | 2 | You'll always remember your first contribution |
 | [Writing a Good Commit Message](https://dev.to/chrissiemhrk/git-commit-message-5e21) | Chrissie Muhorakeye | 2 | Start as you mean to go on |
 | [Writing Good Pull Requests](https://github.blog/2015-01-21-how-to-write-the-perfect-pull-request/) | Keavy McMinn | 2 | Help yourself and others who come after you |
-| [Create a Github Profile Readme](https://www.aboutmonica.com/blog/how-to-create-a-github-profile-readme) | Monica Powell | 2 | Build your own pretty webpage on Github |
+| [Create a GitHub Profile README](https://www.aboutmonica.com/blog/how-to-create-a-github-profile-readme) | Monica Powell | 2 | Build your own pretty webpage on GitHub |
 
-## Try some Code
+## Try Some Code
 | Name | Author | Step | Comments |  
 |------|--------|------------------|----------------| 
 | [Learn to Code by Playing a Game](https://codecombat.com/) | Code Combat | 3 | Learn the concepts while having fun |
-  [Hour of Code](https://code.org/learn) | Code.Orf | 3 | Try and byte-size snippets |
+| [Hour of Code](https://code.org/learn) | Code.org | 3 | Try bite-sized snippets |
 | [Full Stack Developer Course](https://www.freecodecamp.org/) | Free Code Camp | 3 | I'm doing this one - it's excellent. A bit each day |
-| [Pathway Courses](https://www.codecademy.com/) | Microsoft | 3 | These courses are also very popular |
+| [Pathway Courses](https://www.codecademy.com/) | Codecademy | 3 | These courses are also very popular |
 | [Basic Web Development Course](https://dash.generalassemb.ly/) | General Assembly | 3 | As it says on the label |
 | [Foundation of Programming 2 (Java)](https://ocw.ui.ac.id/course/view.php?id=47) | Fariz Darari | 3 | Easy to understand slides for learning Programming with Java! |
 | [Learning on the Go](https://www.sololearn.com/) | Solo Learn | 3 | Do little bits on your phone |
 | [Guided Tracks](https://bento.io/) | @JonHMChan | 3 | Take a byte each day |
-| [learn by building a fictional startup](https://upskillcourses.com/) | Upskill | 3 | If you want a story around what you build, start here |
+| [Learn by Building a Fictional Startup](https://upskillcourses.com/) | Upskill | 3 | If you want a story around what you build, start here |
 | [The Odin Project](https://www.theodinproject.com/) | Thinkful | 3 | Very popular |
 | [Learn to Code HTML & CSS](https://learn.shayhowe.com/) | Shay Howe | 3 | Beautifully done |
 | [A Tour of Go](https://tour.golang.org/welcome/1) | The Go Programming Language | 3 | An easy-to-ramp-up language |
-| [The Javascript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide) | MDM Webdocs | 3 | How to Use and Overview |
+| [The JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide) | MDN Web Docs | 3 | How to use it and overview |
 | [Kids STEM Workshops and Resources](https://nuevofoundation.org/get-involved) | Nuevo Foundation | 3 | Teach kids with fun coding scenarios |
 | [Twilio Quest](https://www.twilio.com/quest) | Twilio | 3 | Learn to code and save The Cloud from the Legacy Systems |
 | [Laravel 6 Beginner](https://www.youtube.com/playlist?list=PLpzy7FIRqpGC8Jk6gyWdSVdxCVXZAsenQ) | Coders Tape | 3 | Level up your skills |
@@ -168,7 +168,7 @@ Also, I'd love it if you've found this Project useful - Could you please click o
 | [Web Directions Summits](https://www.webdirections.org/) | Web Directions | 10 | Love of Learning |
 | [DDD Perth](https://dddperth.com/) | DDDPerth | 10 | Love of Learning |
 | [JSConf](https://jsconf.com/) | JSConf | 10 | Love of Learning |
-| [Github Universe](https://githubuniverse.com/) | Github | 10 | Love of Learning |
+| [GitHub Universe](https://githubuniverse.com/) | GitHub | 10 | Love of Learning |
 
 ## And Then What?
 | Name | Author | Step | Comments |  
