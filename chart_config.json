@@ -1,0 +1,24 @@
+{
+  "type": "line",
+  "data": {
+    "labels": ["2026-02-13","2026-02-12","2026-02-11","2026-02-10","2026-02-09","2026-02-06","2026-02-05"],
+    "datasets": [{
+      "label": "NVDA Close",
+      "data": [182.81,186.94,190.05,188.54,190.04,185.41,171.88],
+      "fill": false,
+      "borderColor": "#2b8cbe",
+      "backgroundColor": "#2b8cbe",
+      "tension": 0.2
+    }]
+  },
+  "options": {
+    "plugins": {
+      "title": {"display": true, "text": "NVIDIA (NVDA) Last 7 Trading Days Close Price"},
+      "legend": {"display": false}
+    },
+    "scales": {
+      "x": {"display": true, "title": {"display": true, "text": "Date"}},
+      "y": {"display": true, "title": {"display": true, "text": "Close (USD)"}}
+    }
+  }
+}
